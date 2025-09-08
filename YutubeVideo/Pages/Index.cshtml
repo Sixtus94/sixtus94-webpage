@@ -1,0 +1,28 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "yutube video ";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+  <div class="text-center">
+     <h1 class="display-4">My Favourite song</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <div class="video-container">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube music video" frameborder="0" allow="accelerometer;
+               autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="animated-text">
+        <p id="animated-text">Enjoy the music!</p>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
+
